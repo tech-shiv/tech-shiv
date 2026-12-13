@@ -64,10 +64,10 @@ Debugged and hardened an n8n workflow that turns Google Sheets rows into AI-gene
 
 ### Experience
 
-- **Software Developer** · DevMarQ Solutions · 2024 – 2026
-- **Senior Software Engineer** · Zibtek · 2022 – 2024
-- **Software Developer** · 610 WebLab · 2021 – 2022
-- **Software Developer** · Heritage Institute of Hotel & Tourism · 2018 – 2019
+- **Software Developer** · DevMarQ Solutions · Nov 2024 – OCT 2026
+- **Senior Software Engineer** · Zibtek · Aug 2022 – Nov 2024
+- **Software Developer** · 610 WebLab · Sep 2021 – July 2022
+- **Software Developer** · Heritage Institute of Hotel & Tourism · 2018 – April 2019
 
 🎓 MCA, Chandigarh University (2021) · B.Sc. Computer Science, Dr Bhimrao Ambedkar University (2018)
 
