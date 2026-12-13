@@ -64,7 +64,7 @@ Debugged and hardened an n8n workflow that turns Google Sheets rows into AI-gene
 
 ### Experience
 
-- **Software Developer** · DevMarQ Solutions · Nov 2024 – OCT 2026
+- **Sr. Backend Engineer** · DevMarQ Solutions · Nov 2024 – OCT 2026
 - **Senior Software Engineer** · Zibtek · Aug 2022 – Nov 2024
 - **Software Developer** · 610 WebLab · Sep 2021 – July 2022
 - **Software Developer** · Heritage Institute of Hotel & Tourism · 2018 – April 2019
